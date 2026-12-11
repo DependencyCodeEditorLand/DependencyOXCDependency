@@ -6,7 +6,7 @@
 
 [submodule "AriaQuery"]
 	path = AriaQuery
-	url = ssh://git@github.com/CodeEditorLand/AriaQuery.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/AriaQuery.git
 	ignore = all
 	branch = Integration
 
