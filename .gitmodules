@@ -18,7 +18,7 @@
 
 [submodule "JavaScriptParserInRust"]
 	path = JavaScriptParserInRust
-	url = ssh://git@github.com/CodeEditorLand/JavaScriptParserInRust.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/JavaScriptParserInRust.git
 	ignore = all
 	branch = Integration
 
