@@ -1,6 +1,6 @@
 [submodule "BenchMarkFiles"]
 	path = BenchMarkFiles
-	url = ssh://git@github.com/CodeEditorLand/BenchMarkFiles.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/BenchMarkFiles.git
 	ignore = all
 	branch = Integration
 
@@ -12,7 +12,7 @@
 
 [submodule "BenchJavaScriptParserWrittenInRust"]
 	path = BenchJavaScriptParserWrittenInRust
-	url = ssh://git@github.com/CodeEditorLand/BenchJavaScriptParserWrittenInRust.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/BenchJavaScriptParserWrittenInRust.git
 	ignore = all
 	branch = Integration
 
@@ -24,72 +24,72 @@
 
 [submodule "UniCodeIDStart"]
 	path = UniCodeIDStart
-	url = ssh://git@github.com/CodeEditorLand/UniCodeIDStart.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/UniCodeIDStart.git
 	ignore = all
 	branch = Integration
 
 [submodule "JsonStripComments"]
 	path = JsonStripComments
-	url = ssh://git@github.com/CodeEditorLand/JsonStripComments.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/JsonStripComments.git
 	ignore = all
 	branch = Integration
 
 [submodule "EslintPluginOxlint"]
 	path = EslintPluginOxlint
-	url = ssh://git@github.com/CodeEditorLand/EslintPluginOxlint.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/EslintPluginOxlint.git
 	ignore = all
 	branch = Integration
 
 [submodule "OXCIntellijPlugin"]
 	path = OXCIntellijPlugin
-	url = ssh://git@github.com/CodeEditorLand/OXCIntellijPlugin.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/OXCIntellijPlugin.git
 	ignore = all
 	branch = Integration
 
 [submodule "BenchNodeJSResolver"]
 	path = BenchNodeJSResolver
-	url = ssh://git@github.com/CodeEditorLand/BenchNodeJSResolver.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/BenchNodeJSResolver.git
 	ignore = all
 	branch = Integration
 
 [submodule "MirrorsOxlint"]
 	path = MirrorsOxlint
-	url = ssh://git@github.com/CodeEditorLand/MirrorsOxlint.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/MirrorsOxlint.git
 	ignore = all
 	branch = Integration
 
 [submodule "BenchJavaScriptLinter"]
 	path = BenchJavaScriptLinter
-	url = ssh://git@github.com/CodeEditorLand/BenchJavaScriptLinter.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/BenchJavaScriptLinter.git
 	ignore = all
 	branch = Integration
 
 [submodule "UniCodeID"]
 	path = UniCodeID
-	url = ssh://git@github.com/CodeEditorLand/UniCodeID.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/UniCodeID.git
 	ignore = all
 	branch = Integration
 
 [submodule "OXCFuzzParser"]
 	path = OXCFuzzParser
-	url = ssh://git@github.com/CodeEditorLand/OXCFuzzParser.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/OXCFuzzParser.git
 	ignore = all
 	branch = Integration
 
 [submodule "OXCResolver"]
 	path = OXCResolver
-	url = ssh://git@github.com/CodeEditorLand/OXCResolver.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/OXCResolver.git
 	ignore = all
 	branch = Integration
 
 [submodule "OXC"]
 	path = OXC
-	url = ssh://git@github.com/CodeEditorLand/OXC.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/OXC.git
 	ignore = all
 	branch = Integration
 
 [submodule "OXCAssets"]
 	path = OXCAssets
-	url = ssh://git@github.com/CodeEditorLand/OXCAssets.git
+	url = ssh://git@github.com/DependencyCodeEditorLand/OXCAssets.git
 	ignore = all
 	branch = Integration
